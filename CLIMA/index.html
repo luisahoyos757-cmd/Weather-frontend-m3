@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App de clima Luisa</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="weather-app">
+  <header id="inicio" class="weather-app__header text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="text-center">App de Clima</h1>
+      <p class="text-center">Consulta el clima de distintas ciudades</p>
+    </div>
+  </header>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="btn btn-primary" href="#ciudades">Ciudades</a>
+      <a class="btn btn-primary" href="#detalle">Ver pronóstico</a>
+    </div>
+  </nav>
+
+  <section class="weather-app__hero">
+    <img src="assets/img/clima.jpg" alt="Imagen clima" class="weather-app__image img-fluid d-block mx-auto">
+  </section>
+
+  <main class="weather-app__main container my-4">
+    <section id="pronostico">
+      <h2 id="ciudades" class="text-center mb-4">Ciudades</h2>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-5 g-4">
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">☁ <br/>Nueva York</h3>
+              <p class="card-text place-card__temp">Temperatura: 22°C</p>
+              <p class="card-text place-card__status">Estado: Nublado</p>
+
+              <button class="btn btn-primary place-card__button" data-city="Nueva York" data-temp="22°C"
+                data-humidity="65%" data-wind="10 km/h" data-feels="20°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">☀️ <br/>Londres</h3>
+              <p class="card-text place-card__temp">Temperatura: 26°C</p>
+              <p class="card-text place-card__status">Estado: Soleado</p>
+
+              <button class="btn btn-primary place-card__button" data-city="Londres" data-temp="26°C"
+                data-humidity="45%" data-wind="5 km/h" data-feels="25°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              
+              <h3 class="card-title place-card__title">🌧️ <br/>París</h3>
+              <p class="card-text place-card__temp">Temperatura: 17°C</p>
+              <p class="card-text place-card__status">Estado: Lluvioso</p>
+             <button class="btn btn-primary place-card__button" data-city="París" data-temp="22°C"
+                data-humidity="80%" data-wind="15 km/h" data-feels="18°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">💨 <br/>Tokio</h3>
+              <p class="card-text place-card__temp">Temperatura: 18°C</p>
+              <p class="card-text place-card__status">Estado: Ventoso</p>
+              <button class="btn btn-primary place-card__button" data-city="Tokio" data-temp="22°C"
+                data-humidity="30%" data-wind="60 km/h" data-feels="20°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">☀️ <br/>Singapur</h3>
+              <p class="card-text place-card__temp">Temperatura: 27°C</p>
+              <p class="card-text place-card__status">Estado: Cielo despejado</p>
+            <button class="btn btn-primary place-card__button" data-city="Singapur" data-temp="27°C"
+                data-humidity="20%" data-wind="1 km/h" data-feels="29°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">🌥️ <br/>Dubái</h3>
+              <p class="card-text place-card__temp">Temperatura: 22°C</p>
+              <p class="card-text place-card__status">Estado: Parcial</p>
+              <button class="btn btn-primary place-card__button"  data-city="Dubái" data-temp="22°C"
+                data-humidity="25%" data-wind="5 km/h" data-feels="22°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">☁️ <br/>Roma</h3>
+              <p class="card-text place-card__temp">Temperatura: 20°C</p>
+              <p class="card-text place-card__status">Estado: Nublado</p>
+           <button class="btn btn-primary place-card__button" data-city="Roma" data-temp="22°C"
+                data-humidity="50%" data-wind="30 km/h" data-feels="20°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">☁️<br/>Valdivia</h3>
+              <p class="card-text place-card__temp">Temperatura: 17°C</p>
+              <p class="card-text place-card__status">Estado: Nublado</p>
+          <button class="btn btn-primary place-card__button" data-city="Valdivia" data-temp="17°C"
+                data-humidity="60%" data-wind="65 km/h" data-feels="15°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">💨 <br/>Bangkok</h3>
+              <p class="card-text place-card__temp">Temperatura: 21°C</p>
+              <p class="card-text place-card__status">Estado: Ventoso</p>
+             <button class="btn btn-primary place-card__button" data-city="Bangkok" data-temp="22°C"
+                data-humidity="30%" data-wind="65 km/h" data-feels="20°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card place-card text-center h-100">
+            <div class="card-body">
+              <h3 class="card-title place-card__title">🌧️ <br/>Cali</h3>
+              <p class="card-text place-card__temp">Temperatura: 22°C</p>
+              <p class="card-text place-card__status">Estado: Lluvia debil</p>
+             <button class="btn btn-primary place-card__button" data-city="Cali" data-temp="22°C"
+                data-humidity="100%" data-wind="10 km/h" data-feels="22°C">
+                Ver detalle
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </section>
+  </main>
+
+  <div id="detalle" class="container mt-5">
+    <div class="card p-4">
+      <h2 id="nombre-ciudad" class="text-center mb-3">Detalle del clima</h2>
+<ul class="list-group mb-4">
+  <li id="temp" class="list-group-item">Temperatura:</li>
+  <li id="humedad" class="list-group-item">Humedad:</li>
+  <li id="viento" class="list-group-item">Viento:</li>
+  <li id="sensacion" class="list-group-item">Sensación térmica:</li>
+</ul>
+
+      <h4 class="text-center">Pronóstico semanal</h4>
+
+      <div id="detalle-semanal" class="row text-center mt-3">
+        <div class="col">
+          <div class="border p-2 rounded">
+            <p id="dia1">Lun</p>
+            <p id="icono1">☀️</p>
+            <p id="grado1">28°C</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border p-2 rounded">
+            <p id="dia2">Mar</p>
+            <p id="icono2">☀️</p>
+            <p id="grado2">30°C</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border p-2 rounded">
+            <p id="dia3">Mié</p>
+            <p id="icono3">☁️</p>
+            <p id="grado3">26°C</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border p-2 rounded">
+            <p id="dia4">Jue</p>
+            <p id="icono4">🌤️</p>
+            <p id="grado4">29°C</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border p-2 rounded">
+            <p id="dia5">Vie</p>
+            <p id="icono5">🌧️</p>
+            <p id="grado5">24°C</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border p-2 rounded">
+            <p id="dia4">Sáb</p>
+            <p id="icono4">🌤️</p>
+            <p id="grado4">29°C</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="border p-2 rounded">
+            <p id="dia4">Dom</p>
+            <p id="icono4">☁️</p>
+            <p id="grado4">15°C</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer class="weather-app__footer bg-dark text-white text-center p-3">
+    <p>Proyecto básico del clima creado por Luisa Hoyos</p>
+    <p>Derechos reservados</p>
+  </footer>
+
+  <script src="https://cd8n.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+
+  
+</body>
+
+</html>
